@@ -1,0 +1,10 @@
+name: RelicsPlugin
+version: '1.0.0'
+main: com.relics.plugin.RelicsPlugin
+api-version: '1.21'
+author: Claude
+description: Plugin de Reliquias Magicas (/relics2)
+commands:
+  relics2:
+    description: Abre o bau de reliquias magicas
+    usage: /relics2

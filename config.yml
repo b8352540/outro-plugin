@@ -1,0 +1,26 @@
+# Cooldowns em segundos.
+# Observacao: os itens "bolsa do ladrao", "clava do fluxo" e "arreio lendario"
+# nao tiveram cooldown especificado no pedido original -> valores padrao abaixo,
+# ajuste como quiser.
+cooldowns:
+  bone: 150                # 2min30s (especificado)
+  willow: 240               # 4min (especificado)
+  thief: 45                 # nao especificado - assumido
+  rocket-elytra: 3           # especificado
+  flux-mace: 8               # nao especificado - assumido
+  legendary-harness: 60      # nao especificado - assumido
+
+willow:
+  control-duration: 30       # segundos controlando o outro jogador
+
+thief:
+  steal-invisibility-duration: 30
+
+flux-mace:
+  launch-velocity: 1.4
+  dash-velocity: 1.8
+  dash-window-seconds: 5
+
+harness:
+  scale: 0.5
+  speed-multiplier: 2.5
